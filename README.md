@@ -97,23 +97,17 @@ Pengujian regresi dilakukan untuk memastikan fitur yang sudah tersedia pada Spri
 
 ## 7. Screenshot Aplikasi
 
-Screenshot berikut merupakan bukti implementasi fitur Sprint #8. Simpan gambar asli dari aplikasi ke folder `screenshots` di dalam folder `CharacterManagerFX`.
+### 1. Name Counter
+![Name Counter](1.png)
 
-### 7.1 Name Counter
+### 2. Card Hover
+![Card Hover](2.png)
 
-![Screenshot Name Counter](01-name-counter.png.png.png)
+### 3. Card Selection
+![Card Selection](3.png)
 
-### 7.2 Card Hover
-
-![Screenshot Card Hover](02-card-hover.png.png)
-
-### 7.3 Card Selection
-
-![Screenshot Card Selection](03-card-selection.png.png)
-
-### 7.4 Role Filter
-
-![Screenshot Role Filter](04-role-filter.png.png)
+### 4. Role Filter
+![Role Filter](4.png)
 
 ## 8. Google Docs Analisis TP19
 
